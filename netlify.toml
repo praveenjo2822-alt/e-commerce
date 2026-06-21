@@ -1,0 +1,10 @@
+[build]
+  # No build command - the site is pre-built static HTML/CSS/JS
+  command = ""
+  publish = "dist"
+
+# Redirect all routes to index.html for SPA-style hash routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
